@@ -1,0 +1,26 @@
+.container {
+  display:block;
+  width: 650px;
+}
+
+.item {
+  background-color: #CE1126;
+  padding: 35px;
+  height:38px
+}
+
+#item2 {
+  background-color:#002868   ;
+  padding: 60px;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  height:90px;
+}
+
+#circle{
+    background-color: white;
+    height:140px;
+    width:140px;
+    border-radius: 50%;
+}
